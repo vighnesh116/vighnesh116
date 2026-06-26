@@ -9,29 +9,28 @@ Full Stack Developer | AI/ML Student
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI%2FML+Engineering+Student;React+%7C+Python+%7C+Flask+%7C+MySQL;Building+Real-World+Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI%2FML+Engineering+Student;React+%7C+Python+%7C+Flask+%7C+MySQL;Building+Real-World+Applications" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 B.E Artificial Intelligence & Machine Learning
-* 🏫 Canara Engineering College
-* 💻 Full Stack Developer passionate about real-world applications
-* 🌱 Currently learning AI/ML and modern web technologies
-* 🚀 Interested in software development and intelligent systems
-* ⚡ Build. Learn. Repeat.
+🎓 B.E Artificial Intelligence & Machine Learning Student
+🏫 Canara Engineering College
+💻 Full Stack Developer passionate about building real-world applications
+🌱 Currently learning AI/ML and modern web technologies
+🚀 Interested in software development and intelligent systems
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Tech Stack
 
 ### Frontend
 
 <p>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
@@ -66,30 +65,30 @@ Full Stack Developer | AI/ML Student
 
 ### 🎓 Scholarship Information Portal
 
-* Full-stack scholarship portal
-* Eligibility verification system
-* React + Flask + MySQL
+* Full-stack web application for scholarship discovery
+* Eligibility verification based on academic and personal criteria
+* Built using React, Flask, Python, and MySQL
 
 ### 🚌 Smart Travel Alarm System
 
-* GPS-based travel alert system
-* Notifies users before destination arrival
-* Designed for bus and train passengers
-
-### 💻 Full Stack Applications
-
-* React frontend
-* Flask backend
-* MySQL database integration
+* GPS-based travel alarm system
+* Alerts passengers before reaching their destination
+* Designed for bus and train travelers
 
 ---
 
-## 📈 GitHub Stats
+## 🎯 Career Goal
+
+Become a Software Engineer and build applications that solve real-world problems.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=vighnesh116&show_icons=true&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vighnesh116&show_icons=true&theme=tokyonight" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vighnesh116&layout=compact&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vighnesh116&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -97,33 +96,28 @@ Full Stack Developer | AI/ML Student
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vighnesh116&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vighnesh116&theme=tokyonight" />
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+## 📈 Contribution Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/vighnesh116/vighnesh116/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/vighnesh116/vighnesh116/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake"
-    src="https://raw.githubusercontent.com/vighnesh116/vighnesh116/output/github-contribution-grid-snake.svg" />
-</picture>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vighnesh116&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ---
 
 ## 📫 Connect With Me
 
-<p>
+<p align="center">
 <a href="https://www.linkedin.com/in/vighnesh-poojary-7a539132b/">
-<img src="https://img.shields.io/badge/LinkedIn-Vighnesh_Poojary-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Vighnesh_Poojary-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="mailto:vghnshpjr@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-vghnshpjr%40gmail.com-red?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-vghnshpjr%40gmail.com-red?style=for-the-badge&logo=gmail" />
 </a>
 </p>
 
@@ -134,5 +128,5 @@ Full Stack Developer | AI/ML Student
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=120&section=footer"/>
 </p>
